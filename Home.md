@@ -10,6 +10,7 @@ There is a huge amount of related work, so here we collect some. Currently this 
 
 # Related ideas
 - [Graphic Category](https://ncatlab.org/nlab/show/graphic+category)
+- [Rewrite System](https://ncatlab.org/nlab/show/abstract+rewriting+system)
 
 # Papers which might be relevant
 - [A unified framework for notions of algebraic theory](https://arxiv.org/abs/1904.08541)
