@@ -14,4 +14,5 @@ There is a huge amount of related work, so here we collect some. Currently this 
 
 # Papers which might be relevant
 - [A unified framework for notions of algebraic theory](https://arxiv.org/abs/1904.08541)
+- [Classification of Non-Associative Algebraic Structures](https://arxiv.org/abs/2306.00425)
 - [Fundamentals of Compositional Rewriting Theory](https://arxiv.org/abs/2204.07175)
