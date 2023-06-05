@@ -1,6 +1,6 @@
 # Identified Common Ground
 
-Following our conversations, there are some themes and points of contact that are becoming clearer as central ideas of our collaboration:
+Following our conversations, there are some themes and points of contact that are becoming clearer as central ideas in our collaboration:
 - The question of "undiscovered mathematical structures" and the disdain for it in the community (we should come up with a catchy name for this "issue").
 - Metamathematics and the development of formal languages and tools that will articulate such "undiscovered" objects.
 - Questions of efficiency and complexity in pure mathematical and computational research.
