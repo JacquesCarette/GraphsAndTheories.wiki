@@ -17,3 +17,6 @@ Collecting examples of "simple" theories that nevertheless are interesting, if o
   - simplest combine
   - Free over empty gives rise to Natural numbers
   - related to Delay Monad
+- Nominal / Substitution Algebra
+  - (work of Jamie Gabbary)
+  - 2-sorted ternary operator with 3 "simple" axioms
