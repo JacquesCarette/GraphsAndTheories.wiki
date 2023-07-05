@@ -5,13 +5,13 @@ Following our conversations, there are some themes and points of contact that ar
 - Metamathematics and the development of formal languages and tools that will articulate such "undiscovered" objects.
 - Questions of efficiency and complexity in pure mathematical and computational research.
 
-# Some stories to tell
-
-- Simple theories still have much to say: [Motivating Examples](Simple_Theories)
-
 # Types/HypRewrite Enumeration of Mathematical Theories
 
 - Translate between type theoretic declarations of mathematical theories and compositional systems based on labelled hypergraph rewriting.
+
+# Some stories to tell
+
+- Simple theories still have much to say: [Motivating Examples](Simple_Theories)
 
 # References
 
