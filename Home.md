@@ -9,6 +9,10 @@ Following our conversations, there are some themes and points of contact that ar
 
 - Simple theories still have much to say: [Motivating Examples](Simple_Theories)
 
+# Types/HypRewrite Enumeration of Mathematical Theories
+
+- Translate between type theoretic declarations of mathematical theories and compositional systems based on labelled hypergraph rewriting.
+
 # References
 
 There is a huge amount of related work, so here we collect some. Currently this is a hodgepodge of stuff that will likely get sorted into a semblance of order once enough material is gathered.
