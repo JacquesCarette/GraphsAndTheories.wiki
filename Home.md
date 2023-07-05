@@ -8,6 +8,8 @@ Following our conversations, there are some themes and points of contact that ar
 # Types/HypRewrite Enumeration of Mathematical Theories
 
 - Translate between type theoretic declarations of mathematical theories and compositional systems based on labelled hypergraph rewriting.
+- Simple enumeration of theories by types up to monoids.
+- Hypergraph rewrite equivalent of simple axioms.
 
 # Some stories to tell
 
