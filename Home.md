@@ -15,6 +15,13 @@ Following our conversations, there are some themes and points of contact that ar
 
 - Simple theories still have much to say: [Motivating Examples](Simple_Theories)
 
+# Some challenges
+
+We know that hypergraph rewriting can tell use that the unit equations and associativity emerge "naturally" from the definition of composition. But what else? In particular:
+- do the triangle and pentagon laws for monoidal categories also arise in this way?
+- there are also sorts of other axioms that magmas can satisfy: which ones arise from rewrites? Maybe best to test this on semicategories first?
+- what about braided categories? (i.e. the symmetry property is likely natural in this sense)
+
 # References
 
 There is a huge amount of related work, so here we collect some. Currently this is a hodgepodge of stuff that will likely get sorted into a semblance of order once enough material is gathered.
