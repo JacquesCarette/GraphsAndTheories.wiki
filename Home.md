@@ -37,6 +37,7 @@ There is a huge amount of related work, so here we collect some. Currently this 
 ## Related ideas
 - [Graphic Category](https://ncatlab.org/nlab/show/graphic+category)
 - [Rewrite System](https://ncatlab.org/nlab/show/abstract+rewriting+system)
+- [Horizontal Categorification](https://ncatlab.org/nlab/show/horizontal+categorification) or oidification has a long list of things that naturally come up.
 
 ## Papers which might be relevant
 - [A unified framework for notions of algebraic theory](https://arxiv.org/abs/1904.08541)
